@@ -1,155 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Harenna Coffee | Link in Bio</title>
-  <!-- Tailwind CSS - Harenna Coffee -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- FontAwesome for Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Google Fonts -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#EDE6D8">
+  <meta name="description" content="Harenna Coffee — specialty coffee sourcing, green coffee trading and distribution. Explore our coffees and wholesale services.">
+  <link rel="canonical" href="https://links.harennacoffee.ae/">
+  <title>Harenna Coffee | Official Links</title>
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/333071975?v=4&amp;s=64">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              brown: '#2C1810',
-              gold: '#C5A059',
-              goldHover: '#b08c48',
-              cream: '#FDFBF7',
-              accent: '#8B4513',
-              cardBg: '#FFFFFF'
-            }
-          },
-          fontFamily: {
-            serif: ['Playfair Display', 'serif'],
-            sans: ['Plus Jakarta Sans', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Orbitron:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; --ivory:#EDE6D8; --burgundy:#2E0D14; --ink:#2E0D14; --muted:#63474b; --line:#2e0d1433; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:"DM Sans",Arial,sans-serif; color:var(--ink); background:var(--ivory); font-size:16px; line-height:1.55; min-height:100vh; }
+    main { width:min(100% - 40px, 440px); margin:auto; padding:54px 0 28px; }
+    header { text-align:center; margin-bottom:37px; }
+    .symbol { width:92px; height:92px; object-fit:contain; display:block; margin:0 auto 19px; border-radius:0; }
+    h1 { margin:0; font-family:Orbitron,"DM Sans",sans-serif; font-weight:500; font-size:clamp(27px, 7vw, 34px); letter-spacing:.035em; line-height:1.3; }
+    .intro { color:var(--muted); font-size:14px; line-height:1.6; max-width:320px; margin:14px auto 0; }
+    .links { display:grid; gap:10px; }
+    .link { display:flex; align-items:center; justify-content:space-between; text-decoration:none; color:var(--ink); min-height:65px; border:1px solid var(--line); border-radius:5px; padding:14px 18px; gap:12px; transition:background .18s,color .18s,border-color .18s; }
+    .link strong { font-size:16px; font-weight:500; display:block; }
+    .link small { display:block; color:var(--muted); font-size:12px; font-weight:400; margin-top:1px; }
+    .link.primary { background:var(--burgundy); color:var(--ivory); border-color:var(--burgundy); }
+    .link.primary small { color:#EDE6D8d1; }
+    .link .arrow { font-size:21px; line-height:1; font-weight:400; flex:none; }
+    .link:hover { border-color:var(--burgundy); background:#2e0d140b; }
+    .link.primary:hover { background:#47232b; color:var(--ivory); }
+    a:focus-visible { outline:2px solid var(--burgundy); outline-offset:4px; }
+    .socials { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 14px; margin:31px auto 0; padding-top:22px; border-top:1px solid var(--line); }
+    .socials a { color:var(--ink); font-size:13px; text-decoration:none; padding:9px 3px; }
+    .socials a:hover { text-decoration:underline; text-underline-offset:4px; }
+    footer { text-align:center; color:var(--muted); font-size:11px; margin:18px auto 8px; }
+    @media (min-width:600px) { main { padding-top:70px; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none!important; } }
+  </style>
 </head>
-<body class="bg-brand-cream text-brand-brown font-sans min-h-screen flex flex-col items-center justify-between p-4 sm:p-6 selection:bg-brand-gold selection:text-white">
-
-  <!-- Main Container -->
-  <main class="w-full max-w-md mx-auto flex flex-col items-center pt-8 pb-12">
-    
-    <!-- Profile Header -->
-    <div class="text-center mb-8 flex flex-col items-center">
-      <div class="relative mb-4">
-        <div class="w-28 h-28 rounded-full bg-brand-brown p-1 shadow-xl ring-2 ring-brand-gold/30 flex items-center justify-center overflow-hidden">
-          <img src="https://harennacoffee.ae/cdn/shop/files/Harenna_Logo.png" alt="Harenna Coffee" class="w-full h-full object-cover rounded-full bg-brand-brown" onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Harenna+Coffee&background=2C1810&color=C5A059&size=128';">
-        </div>
-        <span class="absolute bottom-1 right-1 bg-brand-gold text-brand-brown text-xs p-1.5 rounded-full shadow-md flex items-center justify-center w-6 h-6 ring-2 ring-brand-cream" title="Verified Specialty Coffee">
-          <i class="fa-solid fa-mug-hot"></i>
-        </span>
-      </div>
-
-      <h1 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-brand-brown mb-1">
-        Harenna Coffee
-      </h1>
-      <p class="text-sm font-medium text-brand-gold tracking-wide uppercase mb-3">
-        Specialty Ethiopian Coffee
-      </p>
-      <p class="text-xs sm:text-sm text-brand-brown/80 max-w-xs leading-relaxed italic">
-        "Sourced from the wild, high-altitude forests of Bale, Ethiopia. Roasted for excellence in the UAE."
-      </p>
-    </div>
-
-    <!-- Action Links -->
-    <div class="w-full space-y-3.5">
-
-      <!-- Featured Link: Shop -->
-      <a href="https://harennacoffee.ae" target="_blank" rel="noopener font-medium" 
-         class="group relative flex items-center justify-between w-full p-4 bg-brand-brown text-brand-cream rounded-2xl shadow-lg hover:shadow-xl hover:bg-brand-brown/95 transform hover:-translate-y-0.5 transition-all duration-200 ring-1 ring-brand-gold/40">
-        <div class="flex items-center space-x-3.5">
-          <div class="w-10 h-10 rounded-xl bg-brand-gold/20 flex items-center justify-center text-brand-gold group-hover:scale-110 transition-transform">
-            <i class="fa-solid fa-store text-lg"></i>
-          </div>
-          <div class="text-left">
-            <div class="font-semibold text-sm sm:text-base text-brand-cream">Official E-Commerce Store</div>
-            <div class="text-xs text-brand-gold/90">Shop Roasted Beans & Green Coffee</div>
-          </div>
-        </div>
-        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-brand-gold opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all"></i>
-      </a>
-
-      <!-- WhatsApp Contact -->
-      <a href="https://wa.me/971500000000" target="_blank" rel="noopener" 
-         class="group flex items-center justify-between w-full p-4 bg-brand-cardBg text-brand-brown rounded-2xl shadow-md hover:shadow-lg border border-brand-brown/10 hover:border-brand-gold transform hover:-translate-y-0.5 transition-all duration-200">
-        <div class="flex items-center space-x-3.5">
-          <div class="w-10 h-10 rounded-xl bg-green-500/10 flex items-center justify-center text-green-600 group-hover:scale-110 transition-transform">
-            <i class="fa-brands fa-whatsapp text-xl"></i>
-          </div>
-          <div class="text-left">
-            <div class="font-semibold text-sm sm:text-base">Order via WhatsApp</div>
-            <div class="text-xs text-brand-brown/60">Quick Inquiries & Custom Orders</div>
-          </div>
-        </div>
-        <i class="fa-solid fa-chevron-right text-xs text-brand-brown/40 group-hover:text-brand-gold group-hover:translate-x-0.5 transition-all"></i>
-      </a>
-
-      <!-- Wholesale Inquiries -->
-      <a href="mailto:info@harennacoffee.ae" 
-         class="group flex items-center justify-between w-full p-4 bg-brand-cardBg text-brand-brown rounded-2xl shadow-md hover:shadow-lg border border-brand-brown/10 hover:border-brand-gold transform hover:-translate-y-0.5 transition-all duration-200">
-        <div class="flex items-center space-x-3.5">
-          <div class="w-10 h-10 rounded-xl bg-brand-gold/15 flex items-center justify-center text-brand-goldHover group-hover:scale-110 transition-transform">
-            <i class="fa-solid fa-envelope-open-text text-lg"></i>
-          </div>
-          <div class="text-left">
-            <div class="font-semibold text-sm sm:text-base">B2B & Wholesale Green Coffee</div>
-            <div class="text-xs text-brand-brown/60">Direct Sourcing for Roasteries</div>
-          </div>
-        </div>
-        <i class="fa-solid fa-chevron-right text-xs text-brand-brown/40 group-hover:text-brand-gold group-hover:translate-x-0.5 transition-all"></i>
-      </a>
-
-      <!-- LinkedIn -->
-      <a href="https://linkedin.com" target="_blank" rel="noopener" 
-         class="group flex items-center justify-between w-full p-4 bg-brand-cardBg text-brand-brown rounded-2xl shadow-md hover:shadow-lg border border-brand-brown/10 hover:border-brand-gold transform hover:-translate-y-0.5 transition-all duration-200">
-        <div class="flex items-center space-x-3.5">
-          <div class="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-600 group-hover:scale-110 transition-transform">
-            <i class="fa-brands fa-linkedin-in text-lg"></i>
-          </div>
-          <div class="text-left">
-            <div class="font-semibold text-sm sm:text-base">LinkedIn Corporate Page</div>
-            <div class="text-xs text-brand-brown/60">Industry Updates & Partnerships</div>
-          </div>
-        </div>
-        <i class="fa-solid fa-chevron-right text-xs text-brand-brown/40 group-hover:text-brand-gold group-hover:translate-x-0.5 transition-all"></i>
-      </a>
-
-    </div>
-
-    <!-- Social Icons Footer -->
-    <div class="flex items-center space-x-5 mt-8">
-      <a href="https://instagram.com" target="_blank" class="w-10 h-10 rounded-full bg-brand-cardBg border border-brand-brown/10 shadow-sm flex items-center justify-center text-brand-brown hover:text-brand-gold hover:border-brand-gold transition-colors">
-        <i class="fa-brands fa-instagram text-lg"></i>
-      </a>
-      <a href="https://x.com" target="_blank" class="w-10 h-10 rounded-full bg-brand-cardBg border border-brand-brown/10 shadow-sm flex items-center justify-center text-brand-brown hover:text-brand-gold hover:border-brand-gold transition-colors">
-        <i class="fa-brands fa-x-twitter text-lg"></i>
-      </a>
-      <a href="https://facebook.com" target="_blank" class="w-10 h-10 rounded-full bg-brand-cardBg border border-brand-brown/10 shadow-sm flex items-center justify-center text-brand-brown hover:text-brand-gold hover:border-brand-gold transition-colors">
-        <i class="fa-brands fa-facebook-f text-lg"></i>
-      </a>
-    </div>
-
-  </main>
-
-  <!-- Branding Footer -->
-  <footer class="text-center text-xs text-brand-brown/50 py-4">
-    © <span id="year"></span> Harenna Coffee. All rights reserved.
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+<body>
+<main>
+  <header>
+    <img class="symbol" src="https://avatars.githubusercontent.com/u/333071975?v=4&amp;s=256" width="92" height="92" alt="Harenna Coffee symbol" onerror="this.hidden=true;this.style.display='none'">
+    <h1>Harenna Coffee</h1>
+    <p class="intro">Specialty coffee sourcing, green coffee trading &amp; distribution. Connecting Ethiopian origins with global roasters.</p>
+  </header>
+  <nav class="links" aria-label="Harenna Coffee">
+    <a class="link primary" href="https://harennacoffee.ae/collections/wholesale-green-coffee">
+      <span><strong>Wholesale green coffee</strong><small>Explore our coffees for roasters</small></span><span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="link" href="https://harennacoffee.ae/">
+      <span><strong>Online store</strong><small>Discover coffee and equipment</small></span><span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="link" href="mailto:info@harennacoffee.ae?subject=Green%20coffee%20sample%20request">
+      <span><strong>Request samples</strong><small>Evaluate coffee for your business</small></span><span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="link" href="mailto:info@harennacoffee.ae?subject=Wholesale%20coffee%20inquiry">
+      <span><strong>Wholesale inquiries</strong><small>Pricing, availability and partnerships</small></span><span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="link" href="mailto:info@harennacoffee.ae">
+      <span><strong>Contact us</strong><small>info@harennacoffee.ae</small></span><span class="arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+  <nav class="socials" aria-label="Social media">
+    <a href="https://www.instagram.com/harennacoffee.ae">Instagram</a>
+    <a href="https://www.facebook.com/harennacoffee.ae">Facebook</a>
+    <a href="https://www.tiktok.com/@harennacoffee">TikTok</a>
+    <a href="https://www.youtube.com/@harennacoffee">YouTube</a>
+    <a href="https://x.com/harenna_coffee">X</a>
+  </nav>
+  <footer>© <span id="year">2026</span> Harenna Coffee Company · Dubai, UAE</footer>
+</main>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
